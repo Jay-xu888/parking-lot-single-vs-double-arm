@@ -5,7 +5,7 @@ app_file: index.html
 ---
 # Single and double arm parking lot bids
 
-[Use the online calculator](https://huggingface.co/spaces/JieyaoLighting/parking-lot-single-vs-double-arm) | [Download the study](study.pdf) | [View the data](screen.csv)
+[Use the online calculator](https://huggingface.co/spaces/JieyaoLighting/parking-lot-single-vs-double-arm) | [Study PDF](study.pdf) | [Zenodo archive](https://doi.org/10.5281/zenodo.25818268) | [View the data](screen.csv)
 
 Open index.html for the calculator or guide.html for the worked bid. The 27 pairs of width and angle are examples. A missing option prevents a cost recommendation. No live prices or customer data are used.
 
